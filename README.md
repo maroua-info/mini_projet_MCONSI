@@ -165,6 +165,5 @@ Université 20 Août 1955 Skikda
 
 2025/2026
 
-### ك
 text
 [Mini-Projet SI] Matallah Maroua / Bouzrara Aya/ Abdlouche Lina Sérine/ Hamzaoui Farida – Club Info_Tech
