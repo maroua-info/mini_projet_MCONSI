@@ -1,6 +1,6 @@
- Club InfoTech
+# Club InfoTech
 
- 1/ Description
+## Description
 
 Club InfoTech est une plateforme web de gestion des concours informatiques développée en PHP/MySQL.
 
@@ -14,7 +14,9 @@ Le système permet :
 - Calcul automatique des résultats
 - Affichage du classement général
 
- 2/ Technologies utilisées
+---
+
+## Technologies utilisées
 
 - PHP
 - MySQL
@@ -22,26 +24,147 @@ Le système permet :
 - CSS3
 - Bootstrap
 - XAMPP
-  
- 3/ Fonctionnalités
 
- 3-1/ Administrateur
+---
+
+## Fonctionnalités
+
+### Administrateur
 
 - Gestion des utilisateurs
 - Consultation des statistiques
 - Supervision de la plateforme
 
- 3-2/ Organisateur
+### Organisateur
 
 - Création des concours
 - Gestion des concours
 - Saisie des scores des participants
 - Consultation des résultats
 
- 4/ Participant
+### Participant
+
 - Création de compte
 - Connexion
 - Consultation des concours disponibles
 - Participation aux concours
 - Consultation de ses concours
 - Consultation du classement
+
+---
+
+## Base de données
+
+Nom :
+
+club_infotech
+
+Tables :
+
+users
+
+contests
+
+registrations
+
+scores
+
+
+
+---
+
+Installation
+
+1. Installer XAMPP
+
+
+2. Copier le projet dans :
+
+
+
+htdocs/
+
+3. Créer la base de données :
+
+
+
+club_infotech
+
+4. Importer le fichier SQL
+
+
+5. Démarrer :
+
+
+
+Apache
+
+MySQL
+
+
+6. Ouvrir :
+
+
+
+http://localhost/club_infotech_clean
+
+
+---
+
+Comptes de test
+
+Admin
+
+Email :
+
+admin2@gmail.com
+
+Mot de passe :
+
+password
+
+Participant
+
+Email :
+
+test2@gmail.com
+
+Mot de passe :
+
+1234
+
+
+---
+
+Structure du projet
+
+club_infotech_clean/
+
+│
+├── admin/
+├── organizer/
+├── participant/
+├── includes/
+│
+├── index.php
+├── login.php
+├── register.php
+├── profile.php
+├── classement.php
+│
+└── README.md
+
+
+---
+
+Auteur
+
+Mini Projet SI
+
+Université 20 Août 1955 Skikda
+
+2025/2026
+
+### ك
+text
+[Mini-Projet SI] Matallah Maroua / Bouzrara Aya/ Abdlouche Lina Sérine/ Hamzaoui Farida – Club Info_Tech
